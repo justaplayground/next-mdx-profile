@@ -21,7 +21,7 @@ function Head({
 
   const htmlTitle = overrideTitle
     ? title
-    : `${title} — GiangNT · Front-End Developer`;
+    : `${title} — GiangNT · Software Engineer`;
 
   return (
     <NextHead>

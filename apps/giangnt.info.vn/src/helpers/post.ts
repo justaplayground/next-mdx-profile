@@ -95,7 +95,7 @@ export const getPostStructuredData = ({
       {
         '@type': 'Person',
         name: 'Truong Giang nguyen',
-        jobTitle: 'Front-End Developer',
+        jobTitle: 'Software Engineer',
         url: 'https://www.giangnt.dev/about',
       },
     ],
